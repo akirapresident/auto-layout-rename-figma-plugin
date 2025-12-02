@@ -1,0 +1,8 @@
+{
+  "name": "Auto Layout Auto-Namer",
+  "id": "auto-layout-auto-namer",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma", "figjam"]
+}
+
